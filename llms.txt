@@ -1,0 +1,38 @@
+# Nannylink
+
+> Nannylink (by Trông Trẻ Pro) là nền tảng kết nối gia đình có con nhỏ với Bảo mẫu và Giáo viên Giáo dục sớm tại Việt Nam. Phụ huynh đăng tin tuyển dụng, giáo viên ứng tuyển hoặc được mời; phụ huynh xem hồ sơ đã được xác thực, mở khoá liên hệ và chọn cô phù hợp để chăm sóc, giáo dục trẻ tại nhà.
+
+Nannylink thuộc hệ sinh thái Đào tạo – Cung cấp dịch vụ – Kết nối Bảo mẫu Giáo dục sớm của Trông Trẻ Pro và Học viện Vườn Ươm. Dịch vụ dành cho chăm sóc và giáo dục sớm trẻ nhỏ (trông bé, ăn dặm, ngủ, vận động, Montessori, Reggio...).
+
+Cách hoạt động:
+
+- Phụ huynh đăng tin tuyển dụng (độ tuổi của bé, lịch, khu vực, yêu cầu về cô, mức chi trả) và nhận ứng viên.
+- Giáo viên, bảo mẫu khai hồ sơ (bằng cấp, kinh nghiệm theo lứa tuổi, khu vực nhận ca, mức lương mong muốn) rồi ứng tuyển các tin phù hợp.
+- Hồ sơ cô có thể được xác thực 5 mục (số điện thoại, CCCD, giấy khám sức khoẻ, bằng cấp/chứng chỉ, sơ yếu lý lịch có xác nhận nơi cư trú) để nhận tích xanh; cô qua kiểm tra chuyên môn nhận tích vàng.
+- Phụ huynh dùng gói dịch vụ (có gói miễn phí) để đăng tin, mở khoá thông tin liên hệ và nhận gợi ý cô. Gói Nâng cao và Gói VIP có bảo hành số cô được cung cấp trong 30 ngày.
+- Lương của cô do phụ huynh trả trực tiếp; Nannylink thu phí gói dịch vụ.
+
+## Trang công khai
+
+- [Tin tuyển dụng đang mở](https://nannylink.vn/xem-truoc): xem các tin tuyển bảo mẫu, giáo viên giáo dục sớm không cần đăng nhập.
+- [Giáo viên trên Nannylink](https://nannylink.vn/xem-truoc/giao-vien): xem các cô đang tham gia nền tảng.
+- [Quy chế dịch vụ](https://nannylink.vn/quy-che): quy chế, bảng gói dịch vụ và phí cho phụ huynh và giáo viên.
+- [Tải ứng dụng](https://nannylink.vn/ung-dung): ứng dụng Trông Trẻ Pro cho phụ huynh và cho giáo viên, dùng Nannylink ngay trong app.
+
+## Tài khoản
+
+- [Đăng ký](https://nannylink.vn/dang-ky): tạo tài khoản phụ huynh hoặc giáo viên.
+- [Đăng nhập](https://nannylink.vn/dang-nhap): đăng nhập bằng tài khoản Trông Trẻ Pro.
+
+## Ứng dụng di động
+
+- [App Trông Trẻ Pro - Phụ Huynh trên Google Play](https://play.google.com/store/apps/details?id=com.app.trongtre.pro)
+- [App Trông Trẻ Pro - Phụ Huynh trên App Store](https://apps.apple.com/vn/app/tr%C3%B4ng-tr%E1%BA%BB-pro-ph/id6743826296?l=vi)
+- [App Trông Trẻ Pro - Giáo Viên trên Google Play](https://play.google.com/store/apps/details?id=com.app.trongtre.gv&hl=vi)
+- [App Trông Trẻ Pro - Giáo Viên trên App Store](https://apps.apple.com/vn/app/tr%C3%B4ng-tr%E1%BA%BB-pro-gv/id6744225646?l=vi)
+
+## Optional
+
+- [Trông Trẻ Pro trên Facebook](https://www.facebook.com/Trongtrepro)
+- [Trông Trẻ Pro trên YouTube](https://www.youtube.com/@trong-tre-pro)
+- Liên hệ: hotline 0963 459 888, email bandieuhanh@trongtrepro.edu.vn. Đơn vị vận hành: Công ty Cổ phần Đầu tư và Phát triển Giáo dục Vườn Ươm.
