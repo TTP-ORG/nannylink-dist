@@ -1,1 +1,0 @@
-import{Q as d,T as s}from"./KhoiDong-BhyhTVfQ.js";const t=()=>d("/nannylink-admin/goi-dich-vu"),e=({id:o,quyen_loi:i,dieu_khoan_phi:n,ban_dich:a})=>s("/nannylink-admin/goi-dich-vu",{id:o,...i!==void 0?{quyen_loi:JSON.stringify(i)}:{},...n!==void 0?{dieu_khoan_phi:JSON.stringify(n)}:{},...a!==void 0?{ban_dich:JSON.stringify(a)}:{}});export{e as a,t as l};

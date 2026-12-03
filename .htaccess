@@ -1,0 +1,42 @@
+# SPA: mọi đường dẫn không phải file/thư mục có thật đều trả về index.html để React Router xử lý.
+Options -MultiViews
+DirectoryIndex index.html
+
+# Không có thì Apache gửi .txt không kèm charset, bot đọc sai tiếng Việt trong llms.txt.
+AddDefaultCharset UTF-8
+<IfModule mod_mime.c>
+  AddCharset UTF-8 .js .mjs .css .json .svg .webmanifest
+</IfModule>
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+  # www.<host> → <host> (dùng chung cho nannylink.vn và admin.nannylink.vn), tránh Google thấy 2 bản trùng.
+  RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
+  RewriteRule ^ https://%1%{REQUEST_URI} [R=301,L]
+  RewriteRule ^index\.html$ - [L]
+  # File build bị thiếu (bản cũ đã xoá) phải 404, không trả HTML thay cho JS/CSS.
+  RewriteRule ^assets/ - [L]
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule . /index.html [L]
+</IfModule>
+
+<IfModule !mod_rewrite.c>
+  FallbackResource /index.html
+</IfModule>
+
+<IfModule mod_headers.c>
+  <FilesMatch "^(index\.html|thong-bao-sw\.js)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+  <If "%{REQUEST_URI} =~ m#^/assets/#">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </If>
+</IfModule>
+
+<IfModule mod_deflate.c>
+  <IfModule mod_filter.c>
+    AddOutputFilterByType DEFLATE text/html text/plain text/css text/javascript application/javascript application/json image/svg+xml
+  </IfModule>
+</IfModule>
